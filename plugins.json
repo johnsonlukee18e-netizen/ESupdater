@@ -1,0 +1,11 @@
+{
+  "_comment": "Pluginy z wydaniami na GitHubie. dll: względem folderu sektora; asset: regex nazwy pliku w wydaniu; prerelease: także wersje testowe; optional: można doinstalować, choć nie ma go w paczce sektora. Własne pluginy dopisuje się w %LOCALAPPDATA%\\ESUpdater\\plugins.json.",
+  "plugins": [
+    {"name": "CCAMS", "repo": "kusterjs/CCAMS", "dll": "EPWW/Plugins/CCAMS/CCAMS.dll", "asset": "CCAMS\\.dll$"},
+    {"name": "CDM", "repo": "rpuig2001/CDM", "dll": "EPWW/Plugins/CDM/CDM.dll", "asset": "\\.zip$"},
+    {"name": "AMAN", "repo": "EvenAR/euroscope-aman", "dll": "EPWW/Plugins/AMAN/Aman.dll", "asset": "Aman\\.dll$"},
+    {"name": "vFPC", "repo": "hpeter2/VFPC", "dll": "EPWW/Plugins/vFPC/VFPC.dll", "asset": "\\.zip$"},
+    {"name": "DiscordEuroscope", "repo": "Kirollos/DiscordEuroscope", "dll": "EPWW/Plugins/DiscordEuroscope/DiscordEuroscope.dll", "asset": "\\.dll$", "prerelease": true},
+    {"name": "QuickText", "repo": "johnsonlukee18e-netizen/ESquicktext", "dll": "EPWW/Plugins/QuickText/QuickText.dll", "asset": "QuickText\\.dll$", "optional": true}
+  ]
+}
